@@ -1,0 +1,1 @@
+# Richie's Tech Journal
