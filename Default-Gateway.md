@@ -1,0 +1,1 @@
+A default gateway is part of a computer network that uses internet protocols that to forward packets to other networks when there isn't a specific route that matches the IP's target location.
