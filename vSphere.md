@@ -1,0 +1,1 @@
+vSphere is a program that allows the user to create virtual machines that run on a server as opposed to VMWare where they run off the computer. 
