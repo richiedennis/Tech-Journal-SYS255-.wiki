@@ -1,0 +1,3 @@
+A forward lookup zone is a DNS zone where the hostname to IP address relations is stored. When a computer asks the IP address of a specific hostname, the forward lookup zone is checked and the desired result is returned. Reverse Lookup Zones are the opposite. They store the IP addresses to network hostnames.  
+
+Source: http://www.mustbegeek.com/understanding-forward-and-reverse-lookup-zones-in-dns/
